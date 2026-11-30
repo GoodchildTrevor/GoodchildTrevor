@@ -31,10 +31,11 @@ I'm an **AI / Data Engineer** from Moscow. I build LLM applications that run on 
 
 🛠️ **Tech stack**
 - **Languages:** Python, SQL, Bash, some Julia
-- **LLM / ML:** LangGraph, LangChain, MCP, LiteLLM, Ollama, llama.cpp, Transformers, PyTorch, TensorFlow, spaCy
-- **Search and storage:** Qdrant, pgvector, PostgreSQL, ClickHouse, DuckDB
-- **Data engineering:** Airflow, Superset, Pandas
-- **Backend:** FastAPI, Django, SQLAlchemy, NiceGUI
+- **LLM / ML:** LangGraph, LangChain, MCP, LiteLLM, Ollama, llama.cpp, Transformers, PyTorch, TensorFlow
+- **Search and storage:** Qdrant, PostgreSQL, ClickHouse, DuckDB
+- **Data engineering:** Airflow, DataHub
+- **BI:** Metabase, Superset, DataLens, Graphana
+- **Backend:** FastAPI, Django, SQLAlchemy
 - **DevOps:** Docker, Nginx, Caddy, GitHub Actions, GitLab CI
 
 🎓 **Education**
